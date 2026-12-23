@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Transit pin / front rail body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,34 C34,26 42,22 54,22 C66,22 74,26 74,34 L74,64 C74,70 69,75 63,75 L45,75 C39,75 34,70 34,64 Z" />
+    <!-- Windshield -->
+    <path
+        android:fillColor="#0EA5E9"
+        android:pathData="M40,36 C40,33 42,31 45,31 L63,31 C66,31 68,33 68,36 L68,50 L40,50 Z" />
+    <!-- Emerald MRT stripe -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M34,54 L74,54 L74,59 L34,59 Z" />
+    <!-- Headlights -->
+    <path
+        android:fillColor="#FACC15"
+        android:pathData="M44,66m-3.5,0a3.5,3.5 0,1 1,7 0a3.5,3.5 0,1 1,-7 0" />
+    <path
+        android:fillColor="#FACC15"
+        android:pathData="M64,66m-3.5,0a3.5,3.5 0,1 1,7 0a3.5,3.5 0,1 1,-7 0" />
+    <!-- Rails -->
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M44,76 L37,86 M64,76 L71,86" />
+    <!-- Live signal pulse arc -->
+    <path
+        android:strokeColor="#10B981"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M79,29 A10,10 0 0,1 79,43" />
+</vector>
